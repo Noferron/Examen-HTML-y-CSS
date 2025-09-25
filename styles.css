@@ -1,0 +1,41 @@
+:root{
+    --fontco: white;
+}
+
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--fontco);
+}
+/*rejilla*/
+.grid{
+    display: grid;
+    grid-template-areas: 
+    "header header"
+    "aside main"
+    "footer footer";
+    grid-template-columns: 0.5fr 1fr;
+    grid-template-rows: auto 1fr auto;
+
+}
+/*declaración de estructuras*/
+header{grid-area: header;
+background: red;}
+.lateral{grid-area:aside;
+background: blue;}
+main{grid-area: main;
+background: rgb(255, 0, 174);}
+#zapato{grid-area:footer;
+background: green;}
+/*estilos*/
+nav{
+    border: 3px solid black;
+    border-radius: 10px;
+    padding:10px;
+}
+li{
+    border: 3px solid black;
+}
+ul{
+    font-style: oblique;
+    border: 3px solid black;
+}
